@@ -1,0 +1,18 @@
+version: 2
+
+sources:
+  - name: netflix_raw_source
+    schema: raw
+    tables:
+     - name: r_movies  # name are alias you are giving it inside dbt.
+       identifier: raw_movies   # identifier tells dbt, "Go to the database and look for a table named exactly raw_movies.This is the actual table stored in source DWH
+     - name: r_ratings
+       identifier: raw_ratings
+     - name: r_tags
+       identifier: raw_tags
+     - name: r_genome_tags
+       identifier: raw_genome_tags
+     - name: r_genome_scores
+       identifier: raw_genome_scores
+     - name: r_links
+       identifier: raw_links
